@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a system of interconnected neurons that process inputs using weighted connections.",
+    "source": "nn"
+  },
+  {
+    "question": "What is attention in transformers?",
+    "answer": "Attention allows the model to focus on different parts of the input sequence when making predictions.",
+    "source": "transformer"
+  }
+]

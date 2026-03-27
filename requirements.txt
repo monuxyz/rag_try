@@ -1,0 +1,8 @@
+streamlit
+faiss-cpu
+numpy
+sentence-transformers
+openai
+youtube-transcript-api
+python-dotenv
+scikit-learn
